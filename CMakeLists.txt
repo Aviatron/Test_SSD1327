@@ -1,0 +1,13 @@
+cmake_minimum_required(VERSION 3.5)
+
+project(Test_SSD1327 LANGUAGES C)
+
+add_executable(Test_SSD1327 ssd1327.h helloworld.c)
+
+set(INSTALL_DESTDIR "/tmp")
+
+install(TARGETS Test_SSD1327
+    RUNTIME DESTINATION "${INSTALL_DESTDIR}"
+    BUNDLE DESTINATION "${INSTALL_DESTDIR}"
+    LIBRARY DESTINATION "${INSTALL_DESTDIR}"
+)
